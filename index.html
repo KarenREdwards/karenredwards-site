@@ -152,7 +152,7 @@ nav .btn{height:42px;padding:0 22px;font-size:13px}
 /* photos */
 #photos{background:#fff;border-top:1px solid #E7E4DF;padding:100px 0}
 .pg{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}
-.pg img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#e9e6e0}
+.pg img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#e9e6e0} .shot img[src*="ba0ee9b8"]{background:#fff;object-fit:contain;object-position:50% 100%;padding-top:20px;box-sizing:border-box} .pg img[src*="ba0ee9b8"]{background:#fff;object-fit:contain;object-position:50% 100%;padding-top:12px;box-sizing:border-box}
 .pg .cap{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:12px}
 .pg .cap span{font-size:14px;font-weight:600;color:#111}
 .pg .cap a{font-size:11px;font-weight:700;letter-spacing:.16em;color:#555;border-bottom:1px solid #555;white-space:nowrap}
@@ -247,7 +247,7 @@ p,.use,.roles span{text-wrap:pretty}.pg .cap span{text-wrap:balance}
       </div>
      </div>
      <div class="shot fade d2">
-      <img src="https://static.wixstatic.com/media/aba8cb_d3e655e715aa47e581b8e08c4f9b2396~mv2.jpg" alt="Portrait of Karen R. Edwards, executive coach and technology advisor">
+      <img src="https://static.wixstatic.com/media/aba8cb_ba0ee9b84bd74bcf83bbc4a199bbf4bd~mv2.png" alt="Portrait of Karen R. Edwards, executive coach and technology advisor">
       <div class="tag">
        <small>Credentialed</small><b>Columbia 3CP · Excelia AI-Powered Coach</b>
       </div>
@@ -302,7 +302,7 @@ p,.use,.roles span{text-wrap:pretty}.pg .cap span{text-wrap:balance}
       <p class="use" id="bUse"></p>
       <div class="bt2" id="bText"></div>
       <div class="btns">
-       <button class="btn dark" id="copy" type="button">Copy Bio</button> <a class="btn light" target="_blank" rel="noopener" href="https://static.wixstatic.com/media/aba8cb_d3e655e715aa47e581b8e08c4f9b2396~mv2.jpg">Download Headshot</a> <a class="btn light" id="pdf" target="_blank" rel="noopener" href="#">Download PDF</a>
+       <button class="btn dark" id="copy" type="button">Copy Bio</button> <a class="btn light" target="_blank" rel="noopener" href="https://static.wixstatic.com/media/aba8cb_ba0ee9b84bd74bcf83bbc4a199bbf4bd~mv2.png">Download Headshot</a> <a class="btn light" id="pdf" target="_blank" rel="noopener" href="#">Download PDF</a>
       </div>
      </div>
     </div>
@@ -474,8 +474,8 @@ var V=[["KRE Enterprises","tile-kre.svg","The enterprise uniting Karen's profess
 ["Burning Bush Learning Labs","https://static.wixstatic.com/media/aba8cb_ea16bc26bba24e1ea8269ecf7c4fbdc3~mv2.png/v1/fit/w_400,h_440,q_95,enc_auto/burning-bush-logo.png","Cultivating spiritual growth and faith-informed leadership through reflective learning experiences and The Wellspring.","https://www.burningbushlearninglabs.com"],
 ["KE Speaks","tile-kespeaks.svg","Expanding perspectives through speaking, evidence-based thought leadership and reflective storytelling.","https://www.kespeaks.com"]];
 $('vg').innerHTML=V.map(function(v){return '<a class="vc" target="_blank" rel="noopener" href="'+v[3]+'"><img loading="lazy" src="'+(/[.\/]/.test(v[1])?v[1]:W+v[1]+'~mv2.png')+'" alt="'+esc(v[0])+' logo"><h3>'+esc(v[0])+'</h3><p>'+esc(v[2])+'</p></a>'}).join('');
-var PH=[["Official Headshot","d3e655e715aa47e581b8e08c4f9b2396"],["CDAO Dallas Summit","4b85f76694e348ed8ad43f2fe9bebea5"],["Speaking at CDAO Dallas","2c910c77e0a84c2e9ba5051948fce41b"],["On Stage at CDAO Dallas","02dedcd782a7410e8ab3f0c5417473a2"],["DataConnect Conference","d590b879795e4971892d67e9441461d9"],["Women in Data","751d7a9a5d05440e923d840fbbf2b42c"],["The Future of Data and AI","11df493cb6d94d4e9c78833999d394b3"],["At the Pulpit","ef42596c314c4ab3babf61f2a6eb8ccd"]];
-$('pg').innerHTML=PH.map(function(p){var u=W+p[1]+'~mv2.jpg';return '<figure><img loading="lazy" src="'+u+'" alt="Karen R. Edwards: '+esc(p[0])+'"><div class="cap"><span>'+esc(p[0])+'</span><a target="_blank" rel="noopener" href="'+u+'">DOWNLOAD</a></div></figure>'}).join('');
+var PH=[["Official Headshot","https://static.wixstatic.com/media/aba8cb_ba0ee9b84bd74bcf83bbc4a199bbf4bd~mv2.png"],["CDAO Dallas Summit","4b85f76694e348ed8ad43f2fe9bebea5"],["Speaking at CDAO Dallas","2c910c77e0a84c2e9ba5051948fce41b"],["On Stage at CDAO Dallas","02dedcd782a7410e8ab3f0c5417473a2"],["DataConnect Conference","d590b879795e4971892d67e9441461d9"],["Women in Data","751d7a9a5d05440e923d840fbbf2b42c"],["The Future of Data and AI","11df493cb6d94d4e9c78833999d394b3"],["At the Pulpit","ef42596c314c4ab3babf61f2a6eb8ccd"]];
+$('pg').innerHTML=PH.map(function(p){var u=/\./.test(p[1])?p[1]:W+p[1]+'~mv2.jpg';return '<figure><img loading="lazy" src="'+u+'" alt="Karen R. Edwards: '+esc(p[0])+'"><div class="cap"><span>'+esc(p[0])+'</span><a target="_blank" rel="noopener" href="'+u+'">DOWNLOAD</a></div></figure>'}).join('');
 var CR="https://www.credly.com/users/karen-edwards.b18f64e6/badges/credly",U="https://3959896d-605c-45a2-ad64-e16d00c65fee.usrfiles.com/ugd/aba8cb_";
 function bd(a){return a.map(function(b){return '<a target="_blank" rel="noopener" href="'+b[2]+'"><img loading="lazy" src="'+W+b[1]+'~mv2.png" alt="'+esc(b[0])+'"></a>'}).join('')}
 $('b1').innerHTML=bd([["Columbia Credentialed Professional Executive Coach 3CP","3454eb1c8bc1498bb84bc58820bb68e7",CR],["Columbia Teachers College Front-End Coaching Intensive","4ac6f7b1189a412e8c5c58512e24ff84",CR],["Excelia AI-Powered Coach","66ac74cbddc3452189e100b57da48396",CR]].concat([["NCTRCA Small Business Enterprise (SBE) certification","614356aafa9a44ae841d42d445bb522b",U+"4d02c47359b44c81832c3b649340441c.pdf"],["NCTRCA Minority Business Enterprise (MBE) certification","84c74f65c0fb409d8c8d6fa68b632d4c",U+"d9f908b096da44a487e8f2a1e42df0e8.pdf"],["NCTRCA Women Business Enterprise (WBE) certification","dc152d85a9264c8f937e814dddcbef09",U+"3b07d6f581ee4c1aafd5e1c6ac003fd9.pdf"]]));
