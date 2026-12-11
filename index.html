@@ -42,6 +42,8 @@ nav{display:flex;align-items:center;gap:28px}
 nav a.m{font-size:13px;font-weight:600;letter-spacing:.14em;color:#111}
 nav a.m:hover{color:#666}
 nav .btn{height:42px;padding:0 22px;font-size:13px}
+@media(min-width:1201px){nav{gap:20px}nav a.m{letter-spacing:.1em}}
+@media(max-width:1200px){nav{gap:13px}nav a.m{letter-spacing:.05em;font-size:12.5px}nav .btn{padding:0 18px}}
 @media(max-width:1040px){nav a.m{display:none}}
 @media(max-width:520px){.hd{height:68px}.logo{font-size:15px}nav .btn{padding:0 16px;font-size:12px;height:38px}.wrap{padding:0 22px}}
 /* hero */
@@ -244,7 +246,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #000052;outline-offset:3p
 .fc p{font-size:16px;margin-bottom:18px}
 .go{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .fc .label,.ks .label,.ser .label,.dv .label{font-size:12px}
-.subhd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:84px 0 28px;padding-top:44px;border-top:1px solid #DDD9D2}
+.subhd{scroll-margin-top:32px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:84px 0 28px;padding-top:44px;border-top:1px solid #DDD9D2}
 .subhd h3{font-size:36px;line-height:1.15;margin-top:12px}
 .subhd p{font-size:17px;margin-top:8px}
 .ser{background:#111;padding:44px 44px 48px}
@@ -380,7 +382,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #000052;outline-offset:3p
    <div class="wrap hd">
     <a class="logo" href="#top">KAREN R. EDWARDS</a>
     <nav>
-     <a class="m" href="#work">EXPERTISE</a><a class="m" href="#bios">BIOS</a><a class="m" href="#about">ABOUT</a><a class="m" href="#insights">INSIGHTS</a><a class="m" href="#ventures">VENTURES</a><a class="m" href="#photos">PHOTOS</a><a class="btn dark" href="#contact">Work With Karen</a>
+     <a class="m" href="#work">EXPERTISE</a><a class="m" href="#bios">BIOS</a><a class="m" href="#about">ABOUT</a><a class="m" href="#insights">INSIGHTS</a><a class="m" href="#articles">ARTICLES</a><a class="m" href="#devotions">DEVOTIONS</a><a class="m" href="#ventures">VENTURES</a><a class="m" href="#photos">PHOTOS</a><a class="btn dark" href="#contact">Work With Karen</a>
     </nav>
    </div>
   </header>
@@ -489,7 +491,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #000052;outline-offset:3p
       <a class="fc" target="_blank" rel="noopener" href="https://executivesdiary.com/2026/09/24/karen-r-edwards/"><div class="ph"><img loading="lazy" style="object-position:50% 30%" src="https://static.wixstatic.com/media/aba8cb_7c4e06f432cb44a897456751db6319ad~mv2.png" alt="Executives Diary magazine cover featuring Karen R. Edwards"></div><div class="tx"><div class="label"><span class="nw">Cover Feature ·</span> <span class="nw">Executives Diary</span></div><h3>The Throughline</h3><p>An exploration of the journey from enterprise leadership to executive coaching.</p><span class="go">READ THE FEATURE&nbsp;→</span></div></a>
       <a class="fc" target="_blank" rel="noopener" href="https://kingdomfactor.us/collective/faith-in-business/faith-leadership-superpower-marketplace"><div class="ph"><img loading="lazy" style="object-position:50% 20%" src="https://static.wixstatic.com/media/aba8cb_3e16cd6ddb154202b7c024634fcfef7f~mv2.jpg" alt="Portrait of Karen R. Edwards, featured in Kingdom Factor"></div><div class="tx"><div class="label">Feature · Kingdom Factor</div><h3>Your Superpower in the Marketplace</h3><p>How faith-centered leadership becomes a distinct advantage in the marketplace.</p><span class="go">READ THE ARTICLE&nbsp;→</span></div></a>
      </div>
-     <div class="subhd">
+     <div class="subhd" id="articles">
       <div><div class="label"><span class="nw">From KE Speaks ·</span> <span class="nw">New Every Monday</span></div><h3>Between the Lines</h3><p>Where curiosity leads, perspective follows.</p></div>
       <a class="btn light" target="_blank" rel="noopener" href="https://www.kespeaks.com/articles">Read All Articles</a>
      </div>
