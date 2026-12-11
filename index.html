@@ -228,6 +228,64 @@ p,.use,.roles span{text-wrap:pretty}.pg .cap span{text-wrap:balance}
 .vc img[alt="Burning Bush Learning Labs logo"]{padding:8px 13px 10px;border-radius:12px;background:radial-gradient(circle at 55% 40%,#403228 0%,#342a23 50%,#221e1b 100%)}
 @media (prefers-reduced-motion:reduce){.fade{opacity:1;animation:none}}
 a:focus-visible,button:focus-visible{outline:3px solid #000052;outline-offset:3px}
+
+/* insights redesign + devotions (Dec 11, 2026) */
+[hidden]{display:none!important}
+.nw{white-space:nowrap}
+.fc .ph img[src*="7c4e06f4"]{object-fit:contain!important;object-position:50% 50%!important;background:#fff}.fc .ph:has(img[src*="7c4e06f4"]){background:#fff}
+#insights h2{margin-bottom:44px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.fc{display:flex;background:#fff;border:1px solid #E7E4DF;min-height:300px;transition:transform .35s ease,box-shadow .35s ease}
+.fc:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(17,17,17,.1)}
+.fc .ph{flex:0 0 42%;position:relative;overflow:hidden;background:#ECE9E3}
+.fc .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.fc .tx{display:flex;flex-direction:column;justify-content:center;padding:34px}
+.fc h3{font-size:28px;line-height:1.2;margin:12px 0}
+.fc p{font-size:16px;margin-bottom:18px}
+.go{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.fc .label,.ks .label,.ser .label,.dv .label{font-size:12px}
+.subhd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:84px 0 28px;padding-top:44px;border-top:1px solid #DDD9D2}
+.subhd h3{font-size:36px;line-height:1.15;margin-top:12px}
+.subhd p{font-size:17px;margin-top:8px}
+.ser{background:#111;padding:44px 44px 48px}
+.ser .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:30px}
+.ser .label{color:#C9C6C0}
+.ser h4{font-size:32px;color:#fff;margin-top:10px;line-height:1.15}
+.ser .top p{color:#ddd;max-width:470px;font-size:16px}
+.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sp{display:block;background:#1B1B1B;border:1px solid #2E2E2E;transition:transform .35s ease,border-color .35s ease}
+.sp:hover{transform:translateY(-6px);border-color:#A6A6A6}
+.sp img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.sp .b{padding:22px 22px 24px}
+.sp .n{font-size:11px;font-weight:700;letter-spacing:.22em;color:#A6A6A6;text-transform:uppercase}
+.sp h5{font:600 20px/1.25 'Playfair Display',serif;color:#fff;margin:10px 0 8px}
+.sp p{font-size:14px;color:#cfcfcf}
+.sp .d{display:block;margin-top:14px;font-size:12px;letter-spacing:.12em;color:#A6A6A6;text-transform:uppercase}
+.lg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.ks{display:flex;flex-direction:column;background:#fff;border:1px solid #E7E4DF;transition:transform .35s ease,box-shadow .35s ease}
+.ks:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(17,17,17,.1)}
+.ks img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.ks .b{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}.ks h5{flex:1}
+.ks h5{font:600 20px/1.25 'Playfair Display',serif;color:#111;margin:10px 0 14px}
+.more{display:flex;justify-content:center;margin-top:40px}
+/* devotions */
+#devotions{background:#fff;padding:110px 0}
+#devotions h2{font-size:56px;line-height:1.1;margin:16px 0 14px}
+#devotions .intro{font-size:18px;max-width:700px;margin-bottom:48px}
+.dg{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.dv{display:flex;flex-direction:column;border:1px solid #E7E4DF;background:#fff;transition:transform .35s ease,box-shadow .35s ease}
+.dv:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(17,17,17,.1)}
+.dv .cv{position:relative;aspect-ratio:9/16;overflow:hidden;background:#ECE9E3}
+.dv .cv img{width:100%;height:100%;object-fit:cover}
+.dv .st{position:absolute;left:14px;top:14px;background:#fff;color:#111;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.dv.soon .st{background:#111;color:#fff}
+.dv .b{padding:22px 22px 26px;display:flex;flex-direction:column;flex:1}
+.dv h3{font-size:22px;line-height:1.2;margin:10px 0}
+.dv p{font-size:15px;margin-bottom:18px;flex:1}
+#ventures{border-top:1px solid #E7E4DF}
+@media(max-width:1040px){.dg{grid-template-columns:repeat(2,1fr)}.sg,.lg{grid-template-columns:1fr 1fr}.sg .sp:last-child,.lg .ks:last-child{display:none}}
+@media(max-width:1040px){.fr{grid-template-columns:1fr}}@media(max-width:900px){.subhd{flex-direction:column;align-items:flex-start}.ser .top{flex-direction:column;align-items:flex-start}}
+@media(max-width:640px){.fc{flex-direction:column}.fc .ph{flex:none;aspect-ratio:4/5}.fc .ph img{object-position:50% 0!important}.sg,.lg{grid-template-columns:1fr}.sg .sp:last-child,.lg .ks:last-child{display:block}.ser{padding:32px 22px}.subhd h3{font-size:30px}#devotions{padding:72px 0}#devotions h2{font-size:40px}.dg{grid-template-columns:1fr 1fr;gap:14px}.dv .b{padding:16px}.dv h3{font-size:18px}.dv p{display:none}.dv .st{left:8px;top:8px;font-size:9px;padding:5px 9px}}
 </style>
  <script type="application/ld+json">
 {
@@ -427,38 +485,44 @@ a:focus-visible,button:focus-visible{outline:3px solid #000052;outline-offset:3p
     <div class="wrap">
      <div class="label">Insights and Features</div>
      <h2>Perspectives Worth Exploring</h2>
-     <div class="ig">
-      <a class="ic big" target="_blank" rel="noopener" href="https://executivesdiary.com/2026/09/24/karen-r-edwards/"> 
-       <div class="ph">
-        <img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_7c4e06f432cb44a897456751db6319ad~mv2.png" alt="Executives Diary magazine cover featuring Karen R. Edwards">
-       </div> 
-       <div class="tx">
-        <div class="label nw"><span>Cover Feature ·</span> <span>Executives Diary</span></div>
-        <h3>The Throughline</h3>
-        <p>An exploration of the journey from enterprise leadership to executive coaching.</p>
-        <span class="go">READ THE FEATURE →</span>
-       </div> 
-      </a>
-      <div class="rt">
-       <a class="ic small" target="_blank" rel="noopener" href="https://kingdomfactor.us/collective/faith-in-business/faith-leadership-superpower-marketplace"> 
-        <div class="ph">
-         <img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_3e16cd6ddb154202b7c024634fcfef7f~mv2.jpg" alt="Portrait of Karen R. Edwards, featured in Kingdom Factor">
-        </div> 
-        <div class="tx">
-         <div class="label">Kingdom Factor</div>
-         <h3>Your Superpower in the Marketplace</h3>
-         <span class="go">READ THE ARTICLE →</span>
-        </div> 
-       </a> <a class="ic blk" target="_blank" rel="noopener" href="https://www.kespeaks.com/articles"> 
-        <div class="tx">
-         <div class="label">Every Monday</div>
-         <h3>Exploring Leadership in an Age of Transformation</h3>
-         <p>Evidence-based perspectives on leadership, artificial intelligence and the evolving human experience, including the Behind the Algorithm series.</p>
-         <span class="go">READ THE ARTICLES →</span>
-        </div> 
-       </a>
+     <div class="fr">
+      <a class="fc" target="_blank" rel="noopener" href="https://executivesdiary.com/2026/09/24/karen-r-edwards/"><div class="ph"><img loading="lazy" style="object-position:50% 30%" src="https://static.wixstatic.com/media/aba8cb_7c4e06f432cb44a897456751db6319ad~mv2.png" alt="Executives Diary magazine cover featuring Karen R. Edwards"></div><div class="tx"><div class="label"><span class="nw">Cover Feature ·</span> <span class="nw">Executives Diary</span></div><h3>The Throughline</h3><p>An exploration of the journey from enterprise leadership to executive coaching.</p><span class="go">READ THE FEATURE&nbsp;→</span></div></a>
+      <a class="fc" target="_blank" rel="noopener" href="https://kingdomfactor.us/collective/faith-in-business/faith-leadership-superpower-marketplace"><div class="ph"><img loading="lazy" style="object-position:50% 20%" src="https://static.wixstatic.com/media/aba8cb_3e16cd6ddb154202b7c024634fcfef7f~mv2.jpg" alt="Portrait of Karen R. Edwards, featured in Kingdom Factor"></div><div class="tx"><div class="label">Feature · Kingdom Factor</div><h3>Your Superpower in the Marketplace</h3><p>How faith-centered leadership becomes a distinct advantage in the marketplace.</p><span class="go">READ THE ARTICLE&nbsp;→</span></div></a>
+     </div>
+     <div class="subhd">
+      <div><div class="label"><span class="nw">From KE Speaks ·</span> <span class="nw">New Every Monday</span></div><h3>Between the Lines</h3><p>Where curiosity leads, perspective follows.</p></div>
+      <a class="btn light" target="_blank" rel="noopener" href="https://www.kespeaks.com/articles">Read All Articles</a>
+     </div>
+     <div class="ser">
+      <div class="top">
+       <div><div class="label">Featured Series · Artificial Intelligence</div><h4>Behind the Algorithm</h4></div>
+       <p>A three-part series on the human side of artificial intelligence: what it costs us, what it consumes and what it can promise when it serves humanity.</p>
+      </div>
+      <div class="sg">
+       <a class="sp" target="_blank" rel="noopener" href="https://www.kespeaks.com/post/the-anxiety-behind-the-algorithm-the-human-cost-of-uncertainty-in-an-ai-saturated-world"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_044d9ed1b9f44d53b24d4a0bee0aedd2~mv2.jpg" alt="Cover for The Anxiety Behind the Algorithm"><div class="b"><span class="n">Part One</span><h5>The Anxiety Behind the Algorithm</h5><p>The human cost of uncertainty in an AI-saturated world.</p><span class="d">November 16, 2026</span></div></a>
+       <a class="sp" target="_blank" rel="noopener" href="https://www.kespeaks.com/post/the-appetite-behind-the-algorithm-the-physical-reality-behind-artificial-intelligence"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_5eb23c8e13744a209468406cb7202540~mv2.jpg" alt="Cover for The Appetite Behind the Algorithm"><div class="b"><span class="n">Part Two</span><h5>The Appetite Behind the Algorithm</h5><p>The physical reality behind artificial intelligence.</p><span class="d">November 23, 2026</span></div></a>
+       <a class="sp" target="_blank" rel="noopener" href="https://www.kespeaks.com/post/the-promise-behind-the-algorithm-when-artificial-intelligence-serves-humanity"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_0fa566046fed4ad4a7ee9106bba525a0~mv2.jpg" alt="Cover for The Promise Behind the Algorithm"><div class="b"><span class="n">Part Three</span><h5>The Promise Behind the Algorithm</h5><p>When artificial intelligence serves humanity.</p><span class="d">November 30, 2026</span></div></a>
       </div>
      </div>
+     <div class="lg">
+      <a class="ks" target="_blank" rel="noopener" href="https://www.kespeaks.com/post/ai-enabled-leadership-the-disappearance-of-productive-struggle"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_86b8cffcc8e14fa796352ff1a6668786~mv2.jpg" alt="Cover for AI-Enabled Leadership: The Disappearance of Productive Struggle"><div class="b"><div class="label">Latest Article</div><h5>AI-Enabled Leadership: The Disappearance of Productive Struggle</h5><span class="go">READ&nbsp;→</span></div></a>
+      <a class="ks" target="_blank" rel="noopener" href="https://www.kespeaks.com/post/intelligence-without-assurance"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_5106cd18d3b242c29638e6ce1fe3e76f~mv2.jpg" alt="Cover for Intelligence Without Assurance"><div class="b"><div class="label">Leadership and AI</div><h5>Intelligence Without Assurance</h5><span class="go">READ&nbsp;→</span></div></a>
+      <a class="ks" target="_blank" rel="noopener" href="https://www.kespeaks.com/post/the-quiet-takeover"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_fef5b7ef8a6c4a9692f0c493b6193737~mv2.jpg" alt="Cover for The Quiet Takeover"><div class="b"><div class="label">Leadership and AI</div><h5>The Quiet Takeover</h5><span class="go">READ&nbsp;→</span></div></a>
+     </div>
+    </div>
+   </section>
+   <section id="devotions">
+    <div class="wrap">
+     <div class="label">Faith and Reflection</div>
+     <h2>Devotional Series</h2>
+     <p class="intro">Free devotional series from KE Speaks, drawn from Karen's sermons and her own story, to watch, reflect upon and share.</p>
+     <div class="dg">
+      <a class="dv" target="_blank" rel="noopener" href="https://www.kespeaks.com/wtbtm"><div class="cv"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_cd28e336dec544b0a095a10ffcd7ac0b~mv2.png" alt="Cover for the devotional series What the Bridegroom Taught Me"><span class="st">10 Parts · Free</span></div><div class="b"><div class="label">KE Speaks</div><h3>What the Bridegroom Taught Me</h3><p>A personal story of covenant love, healing, and the grace of the One who claimed us first.</p><span class="go">WATCH THE SERIES&nbsp;→</span></div></a>
+      <a class="dv" target="_blank" rel="noopener" href="https://www.kespeaks.com/hshg"><div class="cv"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_51c03a4c605c4c058f41e9577abdb509~mv2.png" alt="Cover for the devotional series His Story for His Glory"><span class="st">13 Parts · Free</span></div><div class="b"><div class="label">KE Speaks</div><h3>His Story for His Glory</h3><p>A journey through the Gospel of John in three movements: the Way, the Truth, and the Life.</p><span class="go">WATCH THE SERIES&nbsp;→</span></div></a>
+      <a class="dv soon" target="_blank" rel="noopener" href="https://www.kespeaks.com/devotions"><div class="cv"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_5595df0432f044789a5f3f80a2f07048~mv2.png" alt="Cover for the devotional series While I Breathe, I Will Praise the Lord"><span class="st">January 2027</span></div><div class="b"><div class="label">KE Speaks</div><h3>While I Breathe, I Will Praise the Lord</h3><p>Every breath is a gift from God, and each one carries an assignment.</p><span class="go">COMING SOON&nbsp;→</span></div></a>
+      <a class="dv soon" target="_blank" rel="noopener" href="https://www.kespeaks.com/devotions"><div class="cv"><img loading="lazy" src="https://static.wixstatic.com/media/aba8cb_c4ff118875b64502b54d167124b4eb8f~mv2.png" alt="Cover for the devotional series It's Already Done"><span class="st">In the Works</span></div><div class="b"><div class="label">KE Speaks</div><h3>It's Already Done</h3><p>Jesus finished the work at the cross. Learn to live an overcoming kingdom life now.</p><span class="go">COMING SOON&nbsp;→</span></div></a>
+     </div>
+     <div class="more"><a class="btn dark" target="_blank" rel="noopener" href="https://www.kespeaks.com/devotions">Visit Devotions</a></div>
     </div>
    </section>
    <section id="ventures">
